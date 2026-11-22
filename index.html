@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hitesh Kathiriya’s engineering portfolio. Power systems, solar-hybrid infrastructure, Databricks lakehouses, PostgreSQL diagnostics and applied data science.">
+  <meta name="theme-color" content="#111714">
+  <title>Hitesh Kathiriya | Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell masthead">
+    <a class="brand" href="#main"><span>HK</span> Hitesh Kathiriya</a>
+    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Electrical engineering / Data engineering / Data science</p>
+        <h1 id="hero-title">Power systems.<br><em>Data systems.</em></h1>
+        <p class="intro">I’m Hitesh Kathiriya, an electrical engineer and MSc Data Science graduate in Greater London. My work spans utility distribution, solar-hybrid infrastructure, operational troubleshooting, Databricks lakehouses and AI-assisted database diagnostics.</p>
+        <div class="actions"><a class="button primary" href="#experience">Explore experience</a><a class="button secondary" href="#work">View projects</a></div>
+      </div>
+      <section class="instrument" aria-labelledby="lab-title">
+        <div class="instrument-head"><div><p class="eyebrow">Interactive demo</p><h2 id="lab-title">Household energy</h2></div><span class="sample">Synthetic readings</span></div>
+        <div class="controls" aria-label="Energy series"><button type="button" data-series="electricity" aria-pressed="true">Electricity</button><button type="button" data-series="gas" aria-pressed="false">Gas</button></div>
+        <p class="metric" aria-live="polite"><strong id="energy-total">9.8</strong> <span>kWh over 24 hours</span></p>
+        <div class="chart"><svg id="energy-chart" viewBox="0 0 480 170" role="img" aria-labelledby="chart-title chart-desc">
+          <title id="chart-title">Example daily electricity usage</title><desc id="chart-desc">Synthetic electricity readings for a 24-hour period.</desc>
+          <defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#caff70" stop-opacity=".27"/><stop offset="1" stop-color="#caff70" stop-opacity="0"/></linearGradient></defs>
+          <path class="grid" d="M0 20H480 M0 60H480 M0 100H480 M0 140H480 M0 20V140 M120 20V140 M240 20V140 M360 20V140 M480 20V140"/>
+          <path id="area" fill="url(#fill)"/><path id="trace" fill="none" stroke="#caff70" stroke-width="3" vector-effect="non-scaling-stroke"/>
+          <g class="axis"><text x="0" y="165">00:00</text><text x="120" y="165" text-anchor="middle">06:00</text><text x="240" y="165" text-anchor="middle">12:00</text><text x="360" y="165" text-anchor="middle">18:00</text><text x="480" y="165" text-anchor="end">24:00</text></g>
+        </svg></div>
+        <p class="chart-note" id="chart-note">Each point shows energy used in a two-hour interval.</p>
+        <noscript>The interactive chart requires JavaScript.</noscript>
+      </section>
+    </section>
+    <section id="experience" class="shell section" aria-labelledby="experience-title">
+      <div class="section-head"><p class="eyebrow">Professional experience</p><h2 id="experience-title">Engineering in the field</h2></div>
+      <dl class="outcomes">
+        <div><dt>23%</dt><dd>Reported reduction in diesel use at BSNL solar-hybrid sites</dd></div>
+        <div><dt>25+</dt><dd>Client sites supported across London</dd></div>
+        <div><dt>2%</dt><dd>Reduction in technical distribution losses at PGVCL</dd></div>
+        <div><dt>30–45 min</dt><dd>Estimated time saved per recurring investigation</dd></div>
+      </dl>
+      <div class="timeline">
+        <article class="role"><p class="role-date">2022–Present · London, UK</p><div><h3>Security Engineer – Infrastructure &amp; Systems Support</h3><p class="employer">Customised Security Ltd</p><p>Maintain mission-critical networked and cloud-connected systems across 25+ client sites, handling about 10–15 incidents and service requests weekly.</p><details><summary>Responsibilities and results</summary><ul>
+          <li>Lead root-cause investigations across power supplies, plant controllers, field devices and TCP/IP networks. Troubleshoot connectivity, configuration and integration faults from impact assessment through resolution.</li>
+          <li>Coordinate control panels, sensors, communications networks and monitoring platforms to support system availability.</li>
+          <li>Coordinate clients, suppliers, subcontractors and technical teams across 20+ controlled changes annually. Support asset replacement, maintenance, upgrades and commissioning with risk assessment, baseline testing, fault isolation, rollback planning, post-change validation and handover sign-off.</li>
+          <li>Standardise diagnostic procedures, decision records, fault reports, evidence-capture templates and handover documentation. Estimated savings on recurring investigations are 30–45 minutes per incident.</li>
+        </ul></details></div></article>
+        <article class="role"><p class="role-date">2026 · Remote</p><div><h3>Data &amp; AI Engineering Intern</h3><p class="employer">Euron.one · Project-based internship</p><p>Contributed to a client-facing PostgreSQL high-availability observability and retrieval-assisted diagnostic project.</p><details><summary>Responsibilities and results</summary><ul>
+          <li>Contributed Python telemetry collectors and SQL checks for WAL retention, replication lag, inactive replication slots, blocking sessions and connectivity.</li>
+          <li>Supported Git-based changes to FastAPI, SQLAlchemy and Alembic, including schema migrations, endpoint validation and data-flow verification.</li>
+          <li>Helped implement retrieval-augmented diagnostics using embeddings, pgvector and FAISS to surface relevant runbooks and context for engineer review.</li>
+          <li>Documented investigation steps for WAL growth, storage risk, replication delay and recovery point and recovery time objectives (RPO/RTO). Supported peer-reviewed technical recommendations.</li>
+        </ul></details></div></article>
+        <article class="role"><p class="role-date">Jun 2018–Jan 2021 · India</p><div><h3>Electrical Engineer – Power Infrastructure &amp; Solar-Hybrid Systems</h3><p class="employer">Bharat Sanchar Nigam Ltd (BSNL)</p><p>Supported 13 telecom exchanges and remote BTS sites. Delivered 10–100 kW islanded PV, battery and diesel systems, with a reported 23% reduction in diesel consumption and improved site availability.</p><details><summary>Responsibilities and results</summary><ul>
+          <li>Planned power systems for new sites, estimating loads and sizing cables, rectifiers, batteries and generators. Calculated voltage drop and supported solar-battery-diesel dispatch optimisation.</li>
+          <li>Managed operation, maintenance and lifecycle replacement of −48 V DC plants, inverters, rectifiers, UPS equipment and battery banks. Monitored state of health and backup autonomy.</li>
+          <li>Reviewed contractor and consultant calculations, drawings and submissions, with technical sign-off responsibility for site deliverables.</li>
+          <li>Designed and tested earthing and lightning-protection grids against IEC and IS requirements. Led quality inspections, factory and site acceptance testing (FAT/SAT), and safe LV/MV commissioning and energisation.</li>
+          <li>Investigated faults, reliability and capacity constraints. Produced operational reports, coordinated vendors and changes, contributed to budgets, tenders and schedules, and built Python validation scripts and SQL queries for plant data.</li>
+        </ul></details></div></article>
+        <article class="role"><p class="role-date">Mar 2016–Mar 2018 · Ahmedabad, India</p><div><h3>Electrical Design Engineer</h3><p class="employer">VMS Engineering Design Services Pvt Ltd</p><p>Delivered industrial LV/MV design, study review and procurement engineering for a large manufacturing facility.</p><details><summary>Responsibilities and results</summary><ul>
+          <li>Designed distribution networks, motor-control centres (MCCs), transformers, switchgear, earthing and protection interfaces. Produced single-line diagrams, equipment schedules, cable sizing, voltage-drop calculations and specifications in AutoCAD and Excel.</li>
+          <li>Reviewed load-flow, short-circuit, harmonic and protection-coordination studies against plant requirements and IEC standards. Verified equipment ratings, fault levels, transformer sizing, relay settings and multidisciplinary interfaces before construction issue.</li>
+          <li>Performed technical bid evaluations for transformers, switchgear, relays, cables and variable-speed drives (VSDs). Issued supplier clarifications and supported procurement decisions.</li>
+          <li>Contributed calculation templates, design standards and quality-assurance checklists.</li>
+        </ul></details></div></article>
+        <article class="role"><p class="role-date">Nov 2015–Feb 2016 · Bhavnagar, India</p><div><h3>Electrical Engineer</h3><p class="employer">Paschim Gujarat Vij Company Ltd (PGVCL)</p><p>Supported 11 kV and 66 kV distribution and eight substations serving 56 communities. Load balancing and capacity upgrades reduced technical distribution losses by 2%.</p><details><summary>Responsibilities and results</summary><ul>
+          <li>Performed preventive and breakdown maintenance on feeders, power and distribution transformers, circuit breakers, isolators and relay panels. Analysed feeder load and transformer utilisation.</li>
+          <li>Supported commissioning and energisation, including primary and secondary testing of current and voltage transformers (CTs/PTs), protection relays, earthing and SCADA/RTU interfaces.</li>
+          <li>Investigated network trips and transformer faults, recorded corrective actions in SAP within a three-hour SLA, and followed HV/MV switching, isolation, earthing, permit-to-work and restoration procedures.</li>
+        </ul></details></div></article>
+      </div>
+    </section>
+    <section id="work" class="shell section" aria-labelledby="work-title">
+      <div class="section-head"><p class="eyebrow">Internship, independent and academic work</p><h2 id="work-title">Selected projects</h2></div>
+      <div class="projects">
+        <article class="project energy">
+          <div class="visual" aria-hidden="true"><div class="wave"></div></div>
+          <div class="project-body"><p class="eyebrow">Electrical engineering</p><h3>Household energy tracker</h3><p>A project for tracking electricity and gas readings from a London home.</p>
+          <details><summary>Project focus</summary><p>The repository documents the project’s scope: monitoring electricity and gas usage. The interactive demo above uses synthetic readings to illustrate how usage can be viewed over a day.</p></details>
+          <ul class="tags"><li>Energy monitoring</li><li>Meter readings</li></ul><a class="source" href="https://github.com/Hitesh12358/liveenergytracker">View energy tracker repository</a></div>
+        </article>
+        <article class="project pipeline">
+          <div class="visual" aria-hidden="true"><div class="layers"><i></i><i></i><i></i></div></div>
+          <div class="project-body"><p class="eyebrow">Independent project · Jan 2026</p><h3>E-commerce analytics lakehouse</h3><p>Built a Bronze/Silver/Gold pipeline and Databricks SQL dashboards for revenue, product and category performance, conversion and moving averages.</p>
+          <details><summary>Project focus</summary><p>Used PySpark, Spark SQL and Delta Lake for ingestion, cleansing, deduplication, joins, window functions and MERGE upserts. Explored query plans, caching, partitioning and Delta optimisation on sample data, and practised Unity Catalog schemas, grants and lineage.</p></details>
+          <ul class="tags"><li>PySpark</li><li>SQL</li><li>Delta Lake</li></ul><a class="source" href="https://github.com/Hitesh12358/idc_codebasics_databricks">View Databricks notebooks</a></div>
+        </article>
+        <article class="project project-note"><div class="project-body"><p class="eyebrow">Internship project · 2026</p><h3>PostgreSQL WAL &amp; Replication AI Copilot</h3><p>Contributed to high-availability telemetry, backend validation and retrieval-assisted incident investigation.</p><details><summary>Project focus</summary><p>The diagnostic workflow checks replication delay and WAL growth, then retrieves runbook context for engineer review. Backend contributions included FastAPI endpoints, SQLAlchemy and Alembic migrations.</p></details><ul class="tags"><li>PostgreSQL</li><li>FastAPI</li><li>RAG</li></ul><a class="source" href="#experience">See internship experience</a></div></article>
+        <article class="project project-note"><div class="project-body"><p class="eyebrow">Databricks challenge · Jan 2026</p><h3>MLflow experimentation with Spark ML</h3><p>Engineered product-interaction features and compared regression, decision-tree and random-forest baselines.</p><details><summary>Project focus</summary><p>Built an introductory Spark ML workflow for repeatable comparisons. Logged parameters, metrics and artifacts with MLflow.</p></details><ul class="tags"><li>Spark ML</li><li>MLflow</li><li>Feature engineering</li></ul><a class="source" href="https://github.com/Hitesh12358/idc_codebasics_databricks">View Databricks challenge repository</a></div></article>
+        <article class="project project-note"><div class="project-body"><p class="eyebrow">MSc dissertation · 2021–2022</p><h3>Global connectivity using Airbnb data</h3><p>Analysed international traveller origin–destination patterns and developed a comparative Global Connectivity Index.</p><details><summary>Project focus</summary><p>Used Python, Pandas, SQL and NetworkX to study country-to-country travel, identify major inbound markets and compare relative connectivity and traveller distribution. Presented country-level findings using Matplotlib and Seaborn. The academic workflow also used scikit-learn and cloud-platform tools.</p></details><ul class="tags"><li>NetworkX</li><li>Pandas</li><li>SQL</li></ul></div></article>
+        <article class="project orbit">
+          <div class="visual" aria-hidden="true"><div class="rings"></div></div>
+          <div class="project-body"><p class="eyebrow">Data science</p><h3>Falcon 9 landing prediction</h3><p>A data science project exploring whether a Falcon 9 first stage will land successfully.</p>
+          <details><summary>Project focus</summary><p>The prediction target is the first-stage landing outcome. Explore the repository for the underlying project files.</p></details>
+          <ul class="tags"><li>Predictive modeling</li><li>Classification</li></ul><a class="source" href="https://github.com/Hitesh12358/SpaceX_Project">View Falcon 9 repository</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="skills" class="shell section skills" aria-labelledby="skills-title">
+      <div><p class="eyebrow">Technical capabilities</p><h2 id="skills-title">Skills in practice</h2></div>
+      <dl class="skill-list">
+        <div><dt>Power systems &amp; design</dt><dd>LV/MV and 11 kV/66 kV distribution, substations, single-line diagrams, cable sizing, voltage drop, short-circuit calculations, transformers, MCCs, switchgear and protection philosophy. Design assurance covers load flow, protection coordination, harmonics, equipment ratings, earthing and lightning protection.</dd></div>
+        <div><dt>Solar, storage &amp; controls</dt><dd>Grid-connected PV concepts and hands-on 10–100 kW islanded PV/battery/diesel systems. Telecom battery banks and autonomy, −48 V DC, UPS, rectifiers, inverters, SCADA/RTU, controllers, TCP/IP and Modbus. Utility-scale BESS integration and recent UK power-network design are development areas.</dd></div>
+        <div><dt>Commissioning &amp; delivery</dt><dd>Feasibility, load estimation, technical specifications, tenders, vendor evaluation, contractor management, FAT/SAT, energisation and fault analysis. IEC, British Standards, IS, CEA, grid codes and electrical safety/permit-to-work.</dd></div>
+        <div><dt>Engineering tools &amp; analytics</dt><dd>AutoCAD, advanced Excel, Microsoft Office, SAP fault records, Python, SQL and R. ETAP and DIgSILENT PowerFactory through academic and personal work. PVsyst and PVcase concepts for yield, layout and sizing.</dd></div>
+        <div><dt>Data engineering</dt><dd>Python, SQL, PySpark DataFrames, Spark SQL, Databricks notebooks and SQL Warehouses, Delta Lake, Bronze/Silver/Gold, ETL/ELT, Delta MERGE, joins, window functions, data quality, partitioning, caching, query plans and Unity Catalog fundamentals.</dd></div>
+        <div><dt>AI &amp; backend</dt><dd>RAG, embeddings, pgvector, FAISS, PostgreSQL, FastAPI, REST APIs, SQLAlchemy, Alembic, WAL and replication diagnostics. Git, Linux/Bash, logging, incident triage, runbooks, change validation and stakeholder communication.</dd></div>
+        <div><dt>Data science &amp; machine learning</dt><dd>Pandas, NetworkX, scikit-learn, Spark ML, MLflow, Matplotlib, Seaborn, feature engineering, model evaluation, network analysis and academic cloud-platform exposure.</dd></div>
+      </dl>
+    </section>
+    <section id="education" class="shell section skills" aria-labelledby="education-title">
+      <div><p class="eyebrow">Education &amp; credentials</p><h2 id="education-title">Qualifications</h2></div>
+      <dl class="skill-list">
+        <div><dt>MSc Data Science</dt><dd>Middlesex University, London · 2021–2022</dd></div>
+        <div><dt>Postgraduate degree in Automation &amp; Control Power Systems</dt><dd>India · 2015</dd></div>
+        <div><dt>B.Tech Electrical Engineering</dt><dd>Nirma University, Ahmedabad · 2013</dd></div>
+        <div><dt>Certifications and applied learning</dt><dd>IBM Data Science Professional Certificate. Google Advanced Data Analytics Professional Certificate (2025). Databricks 14-day AI &amp; Data Engineering Challenge (2026), covering Delta Lake, Unity Catalog, SQL Warehouses, machine learning and MLflow.</dd></div>
+      </dl>
+    </section>
+    <section id="contact" class="shell section contact" aria-labelledby="contact-title">
+      <p class="eyebrow">Recruiter enquiries</p><h2 id="contact-title">Get in touch</h2><p>Based in Greater London and eligible to work in the UK. Full driving licence and available for international project travel, including Southern Africa.</p>
+      <p>Interested in electrical systems, commissioning, power distribution, renewables, data engineering and AI solutions.</p>
+      <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/hitesh-kathiriya">LinkedIn</a><a class="button secondary" href="https://github.com/Hitesh12358">GitHub</a></div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Hitesh Kathiriya</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
