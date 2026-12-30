@@ -114,16 +114,55 @@
       </div>
     </section>
     <section id="skills" class="shell section skills" aria-labelledby="skills-title">
-      <div><p class="eyebrow">Technical capabilities</p><h2 id="skills-title">Skills in practice</h2></div>
-      <dl class="skill-list">
-        <div><dt>Power systems &amp; design</dt><dd>LV/MV and 11 kV/66 kV distribution, substations, single-line diagrams, cable sizing, voltage drop, short-circuit calculations, transformers, MCCs, switchgear and protection philosophy. Design assurance covers load flow, protection coordination, harmonics, equipment ratings, earthing and lightning protection.</dd></div>
-        <div><dt>Solar, storage &amp; controls</dt><dd>Grid-connected PV concepts and hands-on 10–100 kW islanded PV/battery/diesel systems. Telecom battery banks and autonomy, −48 V DC, UPS, rectifiers, inverters, SCADA/RTU, controllers, TCP/IP and Modbus. Utility-scale BESS integration and recent UK power-network design are development areas.</dd></div>
-        <div><dt>Commissioning &amp; delivery</dt><dd>Feasibility, load estimation, technical specifications, tenders, vendor evaluation, contractor management, FAT/SAT, energisation and fault analysis. IEC, British Standards, IS, CEA, grid codes and electrical safety/permit-to-work.</dd></div>
-        <div><dt>Engineering tools &amp; analytics</dt><dd>AutoCAD, advanced Excel, Microsoft Office, SAP fault records, Python, SQL and R. ETAP and DIgSILENT PowerFactory through academic and personal work. PVsyst and PVcase concepts for yield, layout and sizing.</dd></div>
-        <div><dt>Data engineering</dt><dd>Python, SQL, PySpark DataFrames, Spark SQL, Databricks notebooks and SQL Warehouses, Delta Lake, Bronze/Silver/Gold, ETL/ELT, Delta MERGE, joins, window functions, data quality, partitioning, caching, query plans and Unity Catalog fundamentals.</dd></div>
-        <div><dt>AI &amp; backend</dt><dd>RAG, embeddings, pgvector, FAISS, PostgreSQL, FastAPI, REST APIs, SQLAlchemy, Alembic, WAL and replication diagnostics. Git, Linux/Bash, logging, incident triage, runbooks, change validation and stakeholder communication.</dd></div>
-        <div><dt>Data science &amp; machine learning</dt><dd>Pandas, NetworkX, scikit-learn, Spark ML, MLflow, Matplotlib, Seaborn, feature engineering, model evaluation, network analysis and academic cloud-platform exposure.</dd></div>
-      </dl>
+      <div>
+        <p class="eyebrow">Technical skills</p>
+        <h2 id="skills-title">Data science &amp; analytics</h2>
+        <p class="intro">I use Python and SQL to turn raw records into datasets, dashboards and predictive models. My engineering background helps me connect the results to practical decisions, from investigating faults to planning storage capacity.</p>
+        <ul class="tags" aria-label="Core technologies">
+          <li>Python</li><li>SQL</li><li>scikit-learn</li><li>PySpark</li><li>Databricks</li><li>PostgreSQL</li><li>MLflow</li>
+        </ul>
+      </div>
+      <div>
+        <dl class="skill-list">
+          <div>
+            <dt>Machine learning &amp; model evaluation</dt>
+            <dd>I use pandas, NumPy and scikit-learn for feature engineering, categorical encoding and classification. In my <a class="source" href="https://github.com/Hitesh12358/SpaceX_Project">Falcon 9 analysis</a>, I compared logistic regression, decision trees, support vector machines and k-nearest neighbours using grid search, ten-fold cross-validation and confusion matrices.</dd>
+          </div>
+          <div>
+            <dt>SQL, exploratory analysis &amp; visualisation</dt>
+            <dd>I use joins, aggregations and window functions to calculate revenue, conversion rates and moving averages. I explore patterns with Matplotlib and Seaborn and build interactive dashboards with Plotly Dash and Databricks SQL. My wider toolkit includes R, advanced Excel and Folium for mapping.</dd>
+          </div>
+          <div>
+            <dt>Forecasting &amp; time series</dt>
+            <dd>I built forecasts for PostgreSQL replication lag and storage growth. I used rolling backtests to compare errors across forecast horizons, reported MAE and RMSE, and aligned spikes with alerts to reconstruct incidents. <a class="source" href="postgresql-copilot.html">Try the capacity forecast</a></dd>
+          </div>
+          <div>
+            <dt>Data engineering &amp; lakehouse design</dt>
+            <dd>I built a <a class="source" href="https://github.com/Hitesh12358/idc_codebasics_databricks">Databricks lakehouse</a> with PySpark, Spark SQL and Delta Lake. The pipeline ingests raw events, removes duplicates, applies quality checks and updates reporting tables with Delta MERGE. I explored partitioning, caching, query plans and Unity Catalog permissions across Bronze, Silver and Gold layers.</dd>
+          </div>
+          <div>
+            <dt>Experiment tracking &amp; distributed ML</dt>
+            <dd>I engineered product interaction features in Spark ML and compared regression, decision tree and random forest models. I logged parameters, metrics and model artefacts in MLflow so I could compare runs and trace results back to each experiment.</dd>
+          </div>
+          <div>
+            <dt>Network analysis &amp; research</dt>
+            <dd>For my MSc dissertation, I used Python, pandas, SQL and NetworkX to map travel between countries using Airbnb data. I developed a Global Connectivity Index to compare inbound markets and show how visitor origins varied across destinations.</dd>
+          </div>
+          <div>
+            <dt>Applied AI, databases &amp; APIs</dt>
+            <dd>During my internship, I contributed to retrieval-augmented generation (RAG) using embeddings, pgvector and FAISS to find relevant troubleshooting guides. I also worked on PostgreSQL telemetry, FastAPI endpoints, SQLAlchemy models, Alembic migrations and Python unit tests. I use Git, Linux and Bash for development and troubleshooting.</dd>
+          </div>
+        </dl>
+        <details>
+          <summary>Electrical engineering, energy systems &amp; project delivery</summary>
+          <dl class="skill-list">
+            <div><dt>Power systems &amp; design</dt><dd>LV/MV and 11 kV/66 kV distribution, substations, single-line diagrams, cable sizing, voltage drop, short-circuit calculations, transformers, MCCs, switchgear and protection philosophy. Design assurance covers load flow, protection coordination, harmonics, equipment ratings, earthing and lightning protection.</dd></div>
+            <div><dt>Solar, storage &amp; controls</dt><dd>Grid-connected PV concepts and hands-on 10–100 kW islanded PV/battery/diesel systems. Telecom battery banks and autonomy, −48 V DC, UPS, rectifiers, inverters, SCADA/RTU, controllers, TCP/IP and Modbus. Utility-scale BESS integration and recent UK power-network design are development areas.</dd></div>
+            <div><dt>Commissioning &amp; delivery</dt><dd>Feasibility, load estimation, technical specifications, tenders, vendor evaluation, contractor management, FAT/SAT, energisation and fault analysis. IEC, British Standards, IS, CEA, grid codes and electrical safety/permit-to-work.</dd></div>
+            <div><dt>Engineering software</dt><dd>AutoCAD, Microsoft Office and SAP fault records. ETAP and DIgSILENT PowerFactory through academic and personal work. PVsyst and PVcase concepts for yield, layout and sizing.</dd></div>
+          </dl>
+        </details>
+      </div>
     </section>
     <section id="education" class="shell section skills" aria-labelledby="education-title">
       <div><p class="eyebrow">Education &amp; credentials</p><h2 id="education-title">Qualifications</h2></div>
