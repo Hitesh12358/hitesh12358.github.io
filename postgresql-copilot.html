@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PostgreSQL WAL &amp; Replication AI Copilot | Hitesh Kathiriya</title>
+  <meta name="description" content="Explore Hitesh Kathiriya’s work on incident timelines, storage forecasting and model evaluation with an interactive PostgreSQL example.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main.shell {max-width:960px;padding-block:clamp(2rem,6vw,5rem)}
+    h1 {font-size:clamp(2.2rem,6vw,4.8rem)}
+    h2 {font-size:clamp(1.6rem,3vw,2.2rem)}
+    section {margin-top:2.5rem}
+    .demo {background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,4vw,2.25rem)}
+    .readout {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.5rem 0}
+    output {font:700 clamp(2rem,5vw,3.6rem) var(--heading);color:var(--accent)}
+    label {display:block;font-weight:700}
+    input {width:100%;accent-color:var(--accent);height:2rem;margin:0}
+    .scale {display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted)}
+    .track {display:flex;height:1.3rem;margin-top:1rem;background:#39483f;border-radius:.25rem;overflow:hidden}
+    .track span {background:#9bb8ff;width:70%}
+    .track i {background:var(--accent);width:12%}
+    .demo p:last-child,li {color:var(--muted)}
+    ol {padding-left:1.5rem}
+    li {padding:.5rem 0 .5rem .35rem}
+    li::marker {color:var(--accent)}
+    strong {color:var(--text)}
+  </style>
+</head>
+<body>
+  <header class="shell masthead">
+    <a class="brand" href="./"><span>HK</span> Hitesh Kathiriya</a>
+    <a href="./#work">All projects</a>
+  </header>
+  <main class="shell">
+    <p class="eyebrow">Euron.one · Data &amp; AI Engineering Internship · 2026</p>
+    <h1>PostgreSQL WAL &amp;<br>Replication AI Copilot</h1>
+    <p class="intro">When a replica falls behind, how long can the primary keep accumulating write-ahead logs (WAL) before storage needs attention? I built incident timelines and capacity forecasts to help engineers answer that question in a team monitoring dashboard.</p>
+
+    <section class="demo">
+      <p class="eyebrow">Interactive example · Synthetic data</p>
+      <h2>How much time is left?</h2>
+      <p>A 500 GB disk holds 350 GB. The team wants to intervene at 90% usage, leaving 100 GB of headroom before that threshold.</p>
+      <label for="growth">Net storage growth <span id="rate">5 GB/h</span></label>
+      <input id="growth" type="range" min="0" max="10" step="0.5" value="5" aria-valuetext="5 GB per hour">
+      <div class="scale"><span>Flat</span><span>10 GB/h</span></div>
+      <div class="readout"><strong>Time to 90% usage</strong><output for="growth" id="eta">20 hours</output></div>
+      <div class="track" aria-hidden="true"><span></span><i id="added"></i></div>
+      <div class="scale"><span>350 GB now</span><span id="future">410 GB after 12 h</span></div>
+      <p>Try doubling the growth rate. This example divides headroom by constant net growth. In the project, I combined database growth with WAL forecasts to show how the estimate changes under different growth assumptions.</p>
+    </section>
+
+    <section>
+      <h2>Investigating a replica slowdown</h2>
+      <p>In this illustrative incident, the order of events gives the engineer a lead.</p>
+      <ol>
+        <li><strong>09:00 · Replay slows.</strong> The replica starts applying changes more slowly while the primary continues writing.</li>
+        <li><strong>09:10 · Lag spikes.</strong> Replication delay rises from 100 ms to 2.6 seconds. The timeline places the spike alongside recent alerts.</li>
+        <li><strong>09:25 · Retained WAL grows.</strong> An engineer checks which replication slots are holding older logs and whether the replica is catching up. Timing alone cannot establish the cause.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>What I built and tested</h2>
+      <ol>
+        <li><strong>Incident reconstruction.</strong> I aligned changes in WAL, lag and replay with alerts and surfaced the sequence in React and TypeScript. Engineers can compare the evidence with an AI-generated explanation.</li>
+        <li><strong>Forecast evaluation.</strong> I implemented rolling backtests that predict from earlier samples and compare predictions with later observations. I exposed mean absolute error, root mean squared error and sample counts so engineers can judge forecast quality at each horizon.</li>
+        <li><strong>Backend integration.</strong> I added FastAPI endpoints, SQLAlchemy models and Alembic migrations for predictions and cluster policies. I wrote unit tests for spike detection, error metrics, policy defaults and risk labels.</li>
+      </ol>
+      <p>This standalone demo uses invented readings and runs entirely in your browser.</p>
+      <a class="source" href="./#experience">See my internship experience</a>
+    </section>
+  </main>
+  <script>
+    const growth = document.getElementById('growth')
+    function refresh() {
+      const rate = Number(growth.value)
+      growth.setAttribute('aria-valuetext', rate + ' GB per hour')
+      document.getElementById('rate').textContent = rate + ' GB/h'
+      document.getElementById('eta').textContent = rate === 0
+        ? 'No growth'
+        : Number((100 / rate).toFixed(1)) + ' hours'
+      document.getElementById('added').style.width = (12 * rate / 500 * 100) + '%'
+      document.getElementById('future').textContent = (350 + 12 * rate) + ' GB after 12 h'
+    }
+    growth.addEventListener('input', refresh)
+    refresh()
+  </script>
+</body>
+</html>
